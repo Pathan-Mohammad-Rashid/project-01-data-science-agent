@@ -1,5 +1,43 @@
 # Project 1: Agents for Data Scientists on Gemini (BigQuery & Colab Enterprise)
 
+## Extension: AuraRetail Retention Intelligence
+
+### Overview
+
+AuraRetail Retention Intelligence is a new Agent Skill developed as an extension of Google's Code Vipassana Season 17 Project 1.
+
+The skill extends the Gemini Data Science Agent workflow by connecting customer churn predictions and model explainability with actionable customer-retention intelligence.
+
+### Key Capabilities
+
+- Customer churn risk analysis.
+- Identification of high-priority customer segments.
+- Analysis of model prediction explanations.
+- Evidence-based customer-retention recommendations.
+- Business intelligence reporting.
+
+### Technology Stack
+
+- Google Cloud BigQuery
+- BigQuery ML
+- Gemini Data Science Agent
+- SQL
+- Agent Skills
+
+### New Agent Skill
+
+`.agents/skills/auraretail-retention-brief/SKILL.md`
+
+### Base Project
+
+[Google Project 1 — Gemini Data Science Agent](https://github.com/AbiramiSukumaran/project-01-data-science-agent)
+
+### Challenge
+
+Code Vipassana Season 17 — Skill-Ville: Modern Agentic Data Science Stack on Google Cloud.
+
+
+
 > **Part 1 of the 5-Part Enterprise Agentic Data Science Series on Google Cloud**
 >
 > **Series Arc:**
